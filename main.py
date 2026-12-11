@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "My fan isn't broken, Raka; it's begging for mercy after your 214 searches at 3 a.m."
+ENTRY = "My fan isn't broken, Raka; it's on strike after your 214 searches at 3 a.m."
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 
