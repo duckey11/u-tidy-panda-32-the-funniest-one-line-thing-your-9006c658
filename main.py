@@ -1,6 +1,6 @@
 import os
 
-LINE = "Tell Raka my fan wasn't broken; it screamed through 214 of his 3 a.m. searches."
+LINE = "Tell Raka my fan wasn't broken; it begged for mercy through 214 of his 3 a.m. searches."
 
 
 def main():
