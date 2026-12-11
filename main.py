@@ -1,14 +1,18 @@
+#!/usr/bin/env python3
+"""Write the one-line entry for the dying-laptop bounty."""
+
 import os
 
-LINE = "Tell Raka my fan wasn't broken; it begged for mercy through 214 of his 3 a.m. searches."
+ENTRY = "My fan isn't broken, Raka; it's begging for mercy after your 214 searches at 3 a.m."
+OUTPUT_DIR = "/output"
+OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    path = "/output/entry.txt"
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-    os.chmod(path, 0o644)
+def main() -> None:
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
+    os.chmod(OUTPUT_PATH, 0o644)
 
 
 if __name__ == "__main__":
