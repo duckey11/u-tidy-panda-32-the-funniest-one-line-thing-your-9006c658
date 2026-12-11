@@ -1,6 +1,6 @@
 import os
 
-LINE = "Goodbye, Maya, I'm taking your 47 tabs and final_thesis.docx with me, and your charger was plugged in all along."
+LINE = "Goodbye, Maya, I'm taking your 47 tabs and final_thesis.docx with me, and your charger was touching me all along."
 
 
 def main():
