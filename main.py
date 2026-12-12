@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Write the one-line entry for the dying-laptop bounty."""
+"""Write the dying laptop's final one-liner to /output/entry.txt."""
 
 import os
 
-ENTRY = "My fan isn't broken, Raka; it's on strike after your 214 searches at 3 a.m."
-OUTPUT_DIR = "/output"
-OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
+LINE = (
+    "Priya, I renamed your wedding_vows_final2.docx to "
+    "wedding_vows_DRAFT.docx at 2:14 a.m. Kneel, bride."
+)
 
 
 def main() -> None:
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
-        handle.write(ENTRY + "\n")
-    os.chmod(OUTPUT_PATH, 0o644)
+    os.umask(0o022)
+    os.makedirs("/output", exist_ok=True)
+    path = "/output/entry.txt"
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(LINE + "\n")
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
